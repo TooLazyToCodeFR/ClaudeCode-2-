@@ -1,0 +1,11 @@
+# Netlify: serve the finished page. The daily rebuild happens in GitHub Actions
+# (.github/workflows/daily-briefing.yml), which commits the new page; Netlify
+# redeploys automatically on every commit.
+[build]
+  publish = "site"
+  command = ""
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Cache-Control = "public, max-age=0, must-revalidate"

@@ -1,0 +1,5 @@
+# Cloudflare Pages: serve the finished page from ./site.
+# In the Pages dashboard use: build command = (empty), output directory = site
+name = "daily-briefing"
+pages_build_output_dir = "site"
+compatibility_date = "2026-12-01"
